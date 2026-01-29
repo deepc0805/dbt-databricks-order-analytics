@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: source
+    database: dbt_vs
+    schema: source
+    tables:
+      - name: raw_orders
+      - name: raw_customer
+      - name: raw_payments
